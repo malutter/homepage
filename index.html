@@ -184,9 +184,9 @@
   }
   .mc .sub { background: var(--gras); color: var(--gras-text); }
   .kasse .sub { background: var(--bernstein); color: var(--bernstein-text); }
-  .nas .sub { background: var(--tinte); color: var(--nebel); }
+  .cloud .sub { background: var(--tinte); color: var(--nebel); }
   @media (hover: hover) {
-    .ziel.nas:hover .sub { box-shadow: 0.09em 0.09em 0 var(--bernstein); }
+    .ziel.cloud:hover .sub { box-shadow: 0.09em 0.09em 0 var(--bernstein); }
   }
 
   /* Der Block hebt sich an, wenn man über das Ziel fährt */
@@ -369,12 +369,11 @@
       </div>
     </section>
 
-    <section class="ziel nas" aria-labelledby="nas-adresse">
-      <h2 class="adresse" id="nas-adresse"><span class="sub">nas</span><span class="rest">.lutter-mann.de</span></h2>
+    <section class="ziel cloud" aria-labelledby="cloud-adresse">
+      <h2 class="adresse" id="cloud-adresse"><span class="sub">cloud</span><span class="rest">.lutter-mann.de</span></h2>
       <div class="info">
-        <p>Die Oberfläche meines NAS. Der Zugang ist privat und durch eine Anmeldung geschützt.</p>
-        <p class="klein">Diese Funktion wird noch eingerichtet.</p>
-        <span class="knopf aus" aria-disabled="true">NAS öffnen</span>
+        <p>Meine Nextcloud. Damit komme ich von überall an meine Daten. Der Zugang ist privat und durch eine Anmeldung geschützt.</p>
+        <a class="knopf" href="https://cloud.lutter-mann.de" rel="noopener">Cloud öffnen</a>
       </div>
     </section>
    </div>
